@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Thư Viện Game Đơn Giản</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Quản Lý Thư Viện Game</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Thêm Game Mới</h2>
+            <form id="gameForm">
+                <input type="hidden" id="gameId"> <div class="form-group">
+                    <label for="title">Tên Game:</label>
+                    <input type="text" id="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="genre">Thể Loại:</label>
+                    <input type="text" id="genre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="releaseYear">Năm Phát Hành:</label>
+                    <input type="number" id="releaseYear" min="1950" max="2025" required>
+                </div>
+
+                <button type="submit" id="submitButton">Thêm Game</button>
+            </form>
+        </section>
+        
+        <hr>
+
+        <section class="list-section">
+            <h2>Danh Sách Game</h2>
+            <table id="gameTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên Game</th>
+                        <th>Thể Loại</th>
+                        <th>Năm PH</th>
+                        <th>Hành Động</th>
+                    </tr>
+                </thead>
+                <tbody id="gameList">
+                    </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
